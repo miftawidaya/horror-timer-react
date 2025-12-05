@@ -1,0 +1,25 @@
+{
+  "name": "Horror Timer - Countdown to Fear",
+  "short_name": "Horror Timer",
+  "description": "Professional horror-themed countdown timer with stunning visual effects",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#1a0000",
+  "background_color": "#0a0000"
+}
